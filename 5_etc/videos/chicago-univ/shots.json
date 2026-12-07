@@ -1,0 +1,538 @@
+{
+ "style": "Photorealistic documentary photograph, shot on a 35mm full-frame camera, natural available light, realistic textures, muted warm tones, shallow depth of field. Not an illustration, not a 3D render.",
+ "shots": [
+  {
+   "id": "v01",
+   "from": 1,
+   "kind": "pixabay-video",
+   "query": "university campus aerial",
+   "pick": 378586
+  },
+  {
+   "id": "x02",
+   "from": 5,
+   "kind": "pixabay-image",
+   "query": "professor lecture hall students",
+   "pick": 105709
+  },
+  {
+   "id": "x03",
+   "from": 7,
+   "kind": "pixabay-image",
+   "query": "student laptop writing homework",
+   "pick": 2559795
+  },
+  {
+   "id": "v04",
+   "from": 9,
+   "kind": "pixabay-video",
+   "query": "plant growing timelapse",
+   "pick": 5635
+  },
+  {
+   "id": "x05",
+   "from": 11,
+   "kind": "pixabay-image",
+   "query": "students laptops classroom",
+   "pick": 4727942
+  },
+  {
+   "id": "x06",
+   "from": 13,
+   "kind": "pixabay-image",
+   "query": "student thinking notebook pencil",
+   "pick": 1891732
+  },
+  {
+   "id": "x07",
+   "from": 14,
+   "kind": "pixabay-image",
+   "query": "chicago skyline",
+   "pick": 1869425
+  },
+  {
+   "id": "x08",
+   "from": 17,
+   "kind": "pixabay-image",
+   "query": "gothic university building",
+   "pick": 1604159
+  },
+  {
+   "id": "m-lecture",
+   "from": 19,
+   "kind": "motion"
+  },
+  {
+   "id": "m-three",
+   "from": 26,
+   "kind": "motion"
+  },
+  {
+   "id": "x10",
+   "from": 33,
+   "kind": "pixabay-image",
+   "query": "balance scale",
+   "pick": 2862708
+  },
+  {
+   "id": "x10b",
+   "from": 35,
+   "kind": "pixabay-image",
+   "query": "students working together",
+   "pick": 2557396
+  },
+  {
+   "id": "x11",
+   "from": 37,
+   "kind": "pixabay-image",
+   "query": "light bulb",
+   "pick": 4297386
+  },
+  {
+   "id": "x12",
+   "from": 40,
+   "kind": "pixabay-image",
+   "query": "lecture podium speaker",
+   "pick": 852833
+  },
+  {
+   "id": "m-four",
+   "from": 43,
+   "kind": "motion"
+  },
+  {
+   "id": "x14",
+   "from": 52,
+   "kind": "pixabay-image",
+   "query": "computer code screen",
+   "pick": 1839406
+  },
+  {
+   "id": "m-agents",
+   "from": 54,
+   "kind": "motion"
+  },
+  {
+   "id": "x16",
+   "from": 58,
+   "kind": "pixabay-image",
+   "query": "teacher student talking",
+   "pick": 3765909
+  },
+  {
+   "id": "x17",
+   "from": 60,
+   "kind": "pixabay-image",
+   "query": "student confused studying",
+   "pick": 3483960
+  },
+  {
+   "id": "x18",
+   "from": 63,
+   "kind": "pixabay-image",
+   "query": "group discussion seminar",
+   "pick": 1590832
+  },
+  {
+   "id": "v19",
+   "from": 66,
+   "kind": "pixabay-video",
+   "query": "hourglass",
+   "pick": 26452
+  },
+  {
+   "id": "x20",
+   "from": 71,
+   "kind": "pixabay-image",
+   "query": "university classroom empty",
+   "pick": 347316
+  },
+  {
+   "id": "x21",
+   "from": 76,
+   "kind": "pixabay-image",
+   "query": "teacher grading papers",
+   "pick": 1516644
+  },
+  {
+   "id": "m-cycle",
+   "from": 78,
+   "kind": "motion"
+  },
+  {
+   "id": "m-switch",
+   "from": 90,
+   "kind": "motion"
+  },
+  {
+   "id": "x24",
+   "from": 96,
+   "kind": "pixabay-image",
+   "query": "puzzle pieces",
+   "pick": 3223941
+  },
+  {
+   "id": "x24b",
+   "from": 99,
+   "kind": "pixabay-image",
+   "query": "hands holding together teamwork",
+   "pick": 316638
+  },
+  {
+   "id": "x25",
+   "from": 103,
+   "kind": "pixabay-image",
+   "query": "crossroads road",
+   "pick": 5291766
+  },
+  {
+   "id": "x25b",
+   "from": 105,
+   "kind": "pixabay-image",
+   "query": "light switch",
+   "pick": 6861887
+  },
+  {
+   "id": "v26",
+   "from": 108,
+   "kind": "pixabay-video",
+   "query": "writing pen paper",
+   "pick": 8256
+  },
+  {
+   "id": "m-report",
+   "from": 113,
+   "kind": "motion"
+  },
+  {
+   "id": "v28",
+   "from": 117,
+   "kind": "pixabay-video",
+   "query": "writing notebook",
+   "pick": 12040
+  },
+  {
+   "id": "m-process",
+   "from": 122,
+   "kind": "motion"
+  },
+  {
+   "id": "x30",
+   "from": 129,
+   "kind": "pixabay-image",
+   "query": "robot artificial intelligence",
+   "pick": 3389904
+  },
+  {
+   "id": "x31",
+   "from": 134,
+   "kind": "pixabay-image",
+   "query": "mountain climber",
+   "pick": 1807524
+  },
+  {
+   "id": "x31b",
+   "from": 137,
+   "kind": "pixabay-image",
+   "query": "student studying late night desk",
+   "pick": 8487618
+  },
+  {
+   "id": "v32",
+   "from": 139,
+   "kind": "pixabay-video",
+   "query": "weightlifting gym",
+   "pick": 13360
+  },
+  {
+   "id": "x33",
+   "from": 145,
+   "kind": "pixabay-image",
+   "query": "university library",
+   "pick": 2507902
+  },
+  {
+   "id": "x33b",
+   "from": 148,
+   "kind": "pixabay-image",
+   "query": "blank notebook pages",
+   "pick": 2850091
+  },
+  {
+   "id": "x34",
+   "from": 150,
+   "kind": "pixabay-image",
+   "query": "question mark",
+   "pick": 3707306
+  },
+  {
+   "id": "v35",
+   "from": 151,
+   "kind": "pixabay-video",
+   "query": "people smartphone",
+   "pick": 38084
+  },
+  {
+   "id": "x35b",
+   "from": 155,
+   "kind": "pixabay-image",
+   "query": "crowd people phones",
+   "pick": 3696896
+  },
+  {
+   "id": "m-prob",
+   "from": 158,
+   "kind": "motion"
+  },
+  {
+   "id": "m-know",
+   "from": 165,
+   "kind": "motion"
+  },
+  {
+   "id": "x38",
+   "from": 177,
+   "kind": "pixabay-image",
+   "query": "stack of books",
+   "pick": 3091212
+  },
+  {
+   "id": "x38b",
+   "from": 180,
+   "kind": "pixabay-image",
+   "query": "scientist microscope",
+   "pick": 4402809
+  },
+  {
+   "id": "x38c",
+   "from": 183,
+   "kind": "pixabay-image",
+   "query": "student studying lamp night",
+   "pick": 465350
+  },
+  {
+   "id": "x39",
+   "from": 185,
+   "kind": "pixabay-image",
+   "query": "students studying library",
+   "pick": 7408106
+  },
+  {
+   "id": "x39b",
+   "from": 188,
+   "kind": "pixabay-image",
+   "query": "taking notes notebook",
+   "pick": 7520627
+  },
+  {
+   "id": "v40",
+   "from": 191,
+   "kind": "pixabay-video",
+   "query": "network connections abstract",
+   "pick": 23087
+  },
+  {
+   "id": "x41",
+   "from": 196,
+   "kind": "pixabay-image",
+   "query": "magnifying glass",
+   "pick": 424566
+  },
+  {
+   "id": "m-reflect",
+   "from": 200,
+   "kind": "motion"
+  },
+  {
+   "id": "x43",
+   "from": 211,
+   "kind": "pixabay-image",
+   "query": "students writing classroom",
+   "pick": 8487618
+  },
+  {
+   "id": "x43b",
+   "from": 214,
+   "kind": "pixabay-image",
+   "query": "handwriting paper pen",
+   "pick": 1840276
+  },
+  {
+   "id": "x44",
+   "from": 217,
+   "kind": "pixabay-image",
+   "query": "two papers comparison desk",
+   "pick": 514998
+  },
+  {
+   "id": "x45",
+   "from": 221,
+   "kind": "pixabay-image",
+   "query": "computer mouse click",
+   "pick": 625151
+  },
+  {
+   "id": "m-compare",
+   "from": 230,
+   "kind": "motion"
+  },
+  {
+   "id": "x47",
+   "from": 236,
+   "kind": "pixabay-image",
+   "query": "lecture podium speaker",
+   "pick": 4799482
+  },
+  {
+   "id": "x48",
+   "from": 239,
+   "kind": "pixabay-image",
+   "query": "students writing exam classroom",
+   "pick": 5432830
+  },
+  {
+   "id": "x48b",
+   "from": 245,
+   "kind": "pixabay-image",
+   "query": "teacher watching students exam",
+   "pick": 2521144
+  },
+  {
+   "id": "v49",
+   "from": 249,
+   "kind": "pixabay-video",
+   "query": "computer lab",
+   "pick": 10822
+  },
+  {
+   "id": "x50",
+   "from": 254,
+   "kind": "pixabay-image",
+   "query": "quiet reading room",
+   "pick": 488679
+  },
+  {
+   "id": "m-flip",
+   "from": 259,
+   "kind": "motion"
+  },
+  {
+   "id": "m-lab",
+   "from": 267,
+   "kind": "motion"
+  },
+  {
+   "id": "v53",
+   "from": 274,
+   "kind": "pixabay-video",
+   "query": "student writing desk",
+   "pick": 131989
+  },
+  {
+   "id": "v53b",
+   "from": 279,
+   "kind": "pixabay-image",
+   "query": "student thinking writing",
+   "pick": 2178656
+  },
+  {
+   "id": "x54",
+   "from": 283,
+   "kind": "pixabay-image",
+   "query": "library study room",
+   "pick": 1629308
+  },
+  {
+   "id": "x54b",
+   "from": 287,
+   "kind": "pixabay-image",
+   "query": "chicago university",
+   "pick": 6175173
+  },
+  {
+   "id": "x55",
+   "from": 290,
+   "kind": "pixabay-image",
+   "query": "world map globe",
+   "pick": 9904004
+  },
+  {
+   "id": "x56",
+   "from": 293,
+   "kind": "pixabay-image",
+   "query": "professors meeting",
+   "pick": 5382501
+  },
+  {
+   "id": "m-survey",
+   "from": 295,
+   "kind": "motion"
+  },
+  {
+   "id": "x58",
+   "from": 304,
+   "kind": "pixabay-image",
+   "query": "light bulb",
+   "pick": 1854093
+  },
+  {
+   "id": "x58b",
+   "from": 307,
+   "kind": "pixabay-image",
+   "query": "helping hand",
+   "pick": 3035665
+  },
+  {
+   "id": "m-summary",
+   "from": 310,
+   "kind": "motion"
+  },
+  {
+   "id": "x59c",
+   "from": 322,
+   "kind": "pixabay-image",
+   "query": "notebook laptop desk",
+   "pick": 620817
+  },
+  {
+   "id": "x60",
+   "from": 325,
+   "kind": "pixabay-image",
+   "query": "student looking window thinking",
+   "pick": 4045414
+  },
+  {
+   "id": "x60b",
+   "from": 328,
+   "kind": "pixabay-image",
+   "query": "student studying alone",
+   "pick": 2593395
+  },
+  {
+   "id": "x61",
+   "from": 331,
+   "kind": "pixabay-image",
+   "query": "woman laptop thinking",
+   "pick": 865110
+  },
+  {
+   "id": "x62",
+   "from": 337,
+   "kind": "pixabay-image",
+   "query": "lake reflection mountains",
+   "pick": 10378056
+  },
+  {
+   "id": "v63",
+   "from": 340,
+   "kind": "pixabay-video",
+   "query": "earth globe rotating",
+   "pick": 55990
+  },
+  {
+   "id": "m-end",
+   "from": 344,
+   "kind": "motion"
+  }
+ ]
+}

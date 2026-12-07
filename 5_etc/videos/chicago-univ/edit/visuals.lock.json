@@ -1,0 +1,492 @@
+{
+  "v01": {
+    "sig": "378586",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Media_Hopper_Studio",
+    "page": "https://pixabay.com/videos/id-378586/",
+    "duration": 10.533008
+  },
+  "x02": {
+    "sig": "105709",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "nikolayhg",
+    "page": "https://pixabay.com/photos/university-lecture-campus-education-105709/"
+  },
+  "x03": {
+    "sig": "2559795",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "StockSnap",
+    "page": "https://pixabay.com/photos/laptop-apple-macbook-computer-2559795/"
+  },
+  "v04": {
+    "sig": "5635",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Coverr-Free-Footage",
+    "page": "https://pixabay.com/videos/id-5635/",
+    "duration": 14.366667
+  },
+  "x05": {
+    "sig": "4727942",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Tumisu",
+    "page": "https://pixabay.com/photos/online-course-training-teacher-4727942/"
+  },
+  "x06": {
+    "sig": "1891732",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "congerdesign",
+    "page": "https://pixabay.com/photos/pencil-notebook-crumpled-paper-1891732/"
+  },
+  "x07": {
+    "sig": "1869425",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Pexels",
+    "page": "https://pixabay.com/photos/buildings-illuminated-city-1869425/"
+  },
+  "x08": {
+    "sig": "1604159",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "12019",
+    "page": "https://pixabay.com/photos/yale-university-landscape-1604159/"
+  },
+  "x10": {
+    "sig": "2862708",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "MamaClown",
+    "page": "https://pixabay.com/photos/vintage-scale-balance-balance-scale-2862708/"
+  },
+  "x10b": {
+    "sig": "2557396",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "StockSnap",
+    "page": "https://pixabay.com/photos/people-girls-women-students-2557396/"
+  },
+  "v11": {
+    "sig": "122",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Coverr-Free-Footage",
+    "page": "https://pixabay.com/videos/id-122/",
+    "duration": 13.333333
+  },
+  "x12": {
+    "sig": "852833",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "kherrmann",
+    "page": "https://pixabay.com/photos/event-dialog-lecture-people-852833/"
+  },
+  "x14": {
+    "sig": "1839406",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Pexels",
+    "page": "https://pixabay.com/photos/code-coding-computer-data-1839406/"
+  },
+  "x16": {
+    "sig": "3765909",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "steveriot1",
+    "page": "https://pixabay.com/photos/teacher-property-plant-and-teaching-3765909/"
+  },
+  "x17": {
+    "sig": "3483960",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "geralt",
+    "page": "https://pixabay.com/photos/question-mark-question-science-3483960/"
+  },
+  "x18": {
+    "sig": "1590832",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "tommyyo123",
+    "page": "https://pixabay.com/photos/talking-and-share-the-speachs-1590832/"
+  },
+  "v19": {
+    "sig": "26452",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "MattHrusc",
+    "page": "https://pixabay.com/videos/id-26452/",
+    "duration": 14.866667
+  },
+  "x20": {
+    "sig": "347316",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Goodfreephotos_com",
+    "page": "https://pixabay.com/photos/lecture-hall-auditorium-seats-347316/"
+  },
+  "x21": {
+    "sig": "1516644",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "HarinathR",
+    "page": "https://pixabay.com/photos/evaluation-exam-passed-list-1516644/"
+  },
+  "x24": {
+    "sig": "3223941",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Alexas_Fotos",
+    "page": "https://pixabay.com/photos/puzzle-last-part-joining-together-3223941/"
+  },
+  "x24b": {
+    "sig": "316638",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "PublicDomainPictures",
+    "page": "https://pixabay.com/photos/puzzle-connection-hands-cooperation-316638/"
+  },
+  "x25": {
+    "sig": "5291766",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "PixxlTeufel",
+    "page": "https://pixabay.com/photos/new-year-decision-path-signpost-5291766/"
+  },
+  "x25b": {
+    "sig": "6861887",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Rigby40",
+    "page": "https://pixabay.com/photos/crime-investigation-detective-6861887/"
+  },
+  "v26": {
+    "sig": "8256",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Coverr-Free-Footage",
+    "page": "https://pixabay.com/videos/id-8256/",
+    "duration": 14.733333
+  },
+  "v28": {
+    "sig": "12040",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "chayka1270",
+    "page": "https://pixabay.com/videos/id-12040/",
+    "duration": 10.033008
+  },
+  "x30": {
+    "sig": "3389904",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "geralt",
+    "page": "https://pixabay.com/photos/technology-developer-touch-finger-3389904/"
+  },
+  "x31": {
+    "sig": "1807524",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "sasint",
+    "page": "https://pixabay.com/photos/sunset-men-silhouettes-helping-1807524/"
+  },
+  "x31b": {
+    "sig": "8487618",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Tho-Ge",
+    "page": "https://pixabay.com/photos/write-child-school-learn-pencil-8487618/"
+  },
+  "v32": {
+    "sig": "13360",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "tacofleur",
+    "page": "https://pixabay.com/videos/id-13360/",
+    "duration": 57.4
+  },
+  "x33": {
+    "sig": "2507902",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "TuendeBede",
+    "page": "https://pixabay.com/photos/library-books-dublin-ireland-2507902/"
+  },
+  "x33b": {
+    "sig": "2850091",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "6689062",
+    "page": "https://pixabay.com/photos/journal-write-blank-pages-notes-2850091/"
+  },
+  "x34": {
+    "sig": "3707306",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "TheDigitalArtist",
+    "page": "https://pixabay.com/photos/question-think-help-problem-idea-3707306/"
+  },
+  "v35": {
+    "sig": "38084",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "mephala1980",
+    "page": "https://pixabay.com/videos/id-38084/",
+    "duration": 8
+  },
+  "x35b": {
+    "sig": "3696896",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "geralt",
+    "page": "https://pixabay.com/photos/social-media-smartphone-crowd-3696896/"
+  },
+  "x38": {
+    "sig": "3091212",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Ylanite",
+    "page": "https://pixabay.com/photos/literature-library-knowledge-3091212/"
+  },
+  "x38b": {
+    "sig": "4402809",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "ckstockphoto",
+    "page": "https://pixabay.com/photos/analysis-analyzing-beaker-4402809/"
+  },
+  "x38c": {
+    "sig": "465350",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "stevepb",
+    "page": "https://pixabay.com/photos/light-lamp-bedside-lamp-465350/"
+  },
+  "x39": {
+    "sig": "7408106",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "wal_172619",
+    "page": "https://pixabay.com/photos/library-books-reading-knowledge-7408106/"
+  },
+  "x39b": {
+    "sig": "7520627",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "IqbalStock",
+    "page": "https://pixabay.com/photos/muslim-woman-writing-notebook-7520627/"
+  },
+  "v40": {
+    "sig": "23087",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "arasX",
+    "page": "https://pixabay.com/videos/id-23087/",
+    "duration": 25
+  },
+  "x41": {
+    "sig": "424566",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "shotput",
+    "page": "https://pixabay.com/photos/magnifier-newspaper-history-glass-424566/"
+  },
+  "x43": {
+    "sig": "8487618",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Tho-Ge",
+    "page": "https://pixabay.com/photos/write-child-school-learn-pencil-8487618/"
+  },
+  "x43b": {
+    "sig": "1840276",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Pexels",
+    "page": "https://pixabay.com/photos/notebook-notes-pen-writing-diary-1840276/"
+  },
+  "x44": {
+    "sig": "514998",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "congerdesign",
+    "page": "https://pixabay.com/photos/notes-paper-ball-of-paper-memo-514998/"
+  },
+  "x45": {
+    "sig": "625151",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "422737",
+    "page": "https://pixabay.com/photos/computer-mouse-mouse-pc-625151/"
+  },
+  "v47": {
+    "sig": "172",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Republica",
+    "page": "https://pixabay.com/videos/id-172/",
+    "duration": 17.266667
+  },
+  "x48": {
+    "sig": "5432830",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "MildredR",
+    "page": "https://pixabay.com/photos/pencil-hand-desk-paperwork-test-5432830/"
+  },
+  "x48b": {
+    "sig": "2521144",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "tjevans",
+    "page": "https://pixabay.com/photos/homework-school-problem-number-2521144/"
+  },
+  "v49": {
+    "sig": "10822",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Coverr-Free-Footage",
+    "page": "https://pixabay.com/videos/id-10822/",
+    "duration": 12.033333
+  },
+  "x50": {
+    "sig": "488679",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "jarmoluk",
+    "page": "https://pixabay.com/photos/library-books-reading-room-488679/"
+  },
+  "v53": {
+    "sig": "131989",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Dx21",
+    "page": "https://pixabay.com/videos/id-131989/",
+    "duration": 19.2
+  },
+  "v53b": {
+    "sig": "2178656",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Pexels",
+    "page": "https://pixabay.com/photos/notebook-hand-pen-write-writing-2178656/"
+  },
+  "x54": {
+    "sig": "1629308",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Falkenpost",
+    "page": "https://pixabay.com/photos/george-peabody-library-1629308/"
+  },
+  "x54b": {
+    "sig": "6175173",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "TobiasBrunner",
+    "page": "https://pixabay.com/photos/river-bridges-buildings-structures-6175173/"
+  },
+  "x55": {
+    "sig": "9904004",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Joa70",
+    "page": "https://pixabay.com/photos/africa-growth-development-plant-9904004/"
+  },
+  "x56": {
+    "sig": "5382501",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "RonaldCandonga",
+    "page": "https://pixabay.com/photos/job-office-team-business-internet-5382501/"
+  },
+  "x58": {
+    "sig": "1854093",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Pexels",
+    "page": "https://pixabay.com/photos/light-bulb-lighting-electricity-1854093/"
+  },
+  "x58b": {
+    "sig": "3035665",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "zhivko",
+    "page": "https://pixabay.com/photos/hand-woman-female-man-touch-3035665/"
+  },
+  "x59b": {
+    "sig": "2945401",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "DCG_MAK",
+    "page": "https://pixabay.com/photos/checklist-list-ticked-off-hook-2945401/"
+  },
+  "x59c": {
+    "sig": "620817",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "Firmbee",
+    "page": "https://pixabay.com/photos/office-notes-notepad-entrepreneur-620817/"
+  },
+  "x60": {
+    "sig": "4045414",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "ninosouza",
+    "page": "https://pixabay.com/photos/reading-woman-girl-book-person-4045414/"
+  },
+  "x60b": {
+    "sig": "2593395",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "StockSnap",
+    "page": "https://pixabay.com/photos/table-chairs-sofa-people-alone-2593395/"
+  },
+  "v61": {
+    "sig": "111281",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "AttilaPergel",
+    "page": "https://pixabay.com/videos/id-111281/",
+    "duration": 20.466016
+  },
+  "x62": {
+    "sig": "10378056",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "NUNZG",
+    "page": "https://pixabay.com/photos/banff-national-park-herbert-lake-10378056/"
+  },
+  "v63": {
+    "sig": "55990",
+    "kind": "pixabay-video",
+    "source": "pixabay",
+    "user": "Sachingh",
+    "page": "https://pixabay.com/videos/id-55990/",
+    "duration": 76.733333
+  },
+  "x11": {
+    "sig": "4297386",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "sakulich",
+    "page": "https://pixabay.com/photos/merry-christmas-light-bulb-lamp-4297386/"
+  },
+  "x47": {
+    "sig": "4799482",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "creative-thoughts",
+    "page": "https://pixabay.com/photos/conference-speaking-speak-meeting-4799482/"
+  },
+  "x61": {
+    "sig": "865110",
+    "kind": "pixabay-image",
+    "source": "pixabay",
+    "user": "picjumbo_com",
+    "page": "https://pixabay.com/photos/female-diary-journal-write-865110/"
+  }
+}
