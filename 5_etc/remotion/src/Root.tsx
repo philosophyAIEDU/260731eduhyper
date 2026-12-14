@@ -10,10 +10,21 @@ import { ChicagoUniv, calculateMetadata as chicagoMeta, DUR as CHICAGO_DUR } fro
 import { YeonsungAiClass, calculateMetadata as yeonsungMeta, DUR as YEONSUNG_DUR } from './videos/yeonsung-ai-class';
 import { AiEraAssignmentPractice, calculateMetadata as practiceMeta, DUR as PRACTICE_DUR } from './videos/ai-era-assignment-practice';
 import { calculateMetadata as nb3Meta, DUR as NB3_DUR, Nanobanana3Prof } from './videos/nanobanana3-prof';
+import { calculateMetadata as mdMeta, DUR as MD_DUR, ModuAi } from './videos/modu-ai';
 
 // One <Composition> per video. New video: copy src/videos/ai-era-assignment, register it here.
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition
+      id="modu-ai"
+      component={ModuAi}
+      durationInFrames={MD_DUR * 30}
+      fps={30}
+      width={1920}
+      height={1080}
+      defaultProps={{ cues: [], sfx: true }}
+      calculateMetadata={mdMeta}
+    />
     <Composition
       id="nanobanana3-prof"
       component={Nanobanana3Prof}

@@ -1,0 +1,119 @@
+{
+ "style": "cinematic, dark moody, photorealistic",
+ "shots": [
+  {
+   "id": "hook",
+   "kind": "pixabay-video",
+   "query": "sunrise city timelapse",
+   "pick": 276392
+  },
+  {
+   "id": "telecom",
+   "kind": "pixabay-image",
+   "query": "smartphone hand call",
+   "pick": 564155
+  },
+  {
+   "id": "cost",
+   "kind": "pixabay-image",
+   "query": "server room data center",
+   "pick": 4688477
+  },
+  {
+   "id": "gate",
+   "kind": "pixabay-image",
+   "query": "three doors choice",
+   "pick": 1690423
+  },
+  {
+   "id": "elder",
+   "kind": "pixabay-image",
+   "query": "senior hands smartphone",
+   "pick": 4130253
+  },
+  {
+   "id": "oldphone",
+   "kind": "pixabay-image",
+   "query": "vintage telephone",
+   "pick": 3594206
+  },
+  {
+   "id": "incoming",
+   "kind": "pixabay-image",
+   "query": "incoming call smartphone",
+   "pick": 410311
+  },
+  {
+   "id": "apart",
+   "kind": "pixabay-video",
+   "query": "apartment buildings aerial",
+   "pick": 95227
+  },
+  {
+   "id": "data",
+   "kind": "pixabay-video",
+   "query": "data digital network",
+   "pick": 23087
+  },
+  {
+   "id": "crowd",
+   "kind": "pixabay-image",
+   "query": "people walking city street",
+   "pick": 400811
+  },
+  {
+   "id": "seoul",
+   "kind": "pixabay-video",
+   "query": "seoul night city",
+   "pick": 337459
+  },
+  {
+   "id": "pills",
+   "kind": "pixabay-image",
+   "query": "medicine pills prescription",
+   "pick": 1539191
+  },
+  {
+   "id": "chat",
+   "kind": "pixabay-image",
+   "query": "smartphone messaging chat",
+   "pick": 925284
+  },
+  {
+   "id": "store",
+   "kind": "pixabay-image",
+   "query": "electronics store shop",
+   "pick": 3877800
+  },
+  {
+   "id": "clock",
+   "kind": "pixabay-image",
+   "query": "alarm clock morning",
+   "pick": 650753
+  },
+  {
+   "id": "road",
+   "kind": "pixabay-image",
+   "query": "road fork choice",
+   "pick": 5291766
+  },
+  {
+   "id": "caution",
+   "kind": "pixabay-image",
+   "query": "magnifying glass",
+   "pick": 424566
+  },
+  {
+   "id": "hope",
+   "kind": "pixabay-video",
+   "query": "sunrise sky clouds",
+   "pick": 328740
+  },
+  {
+   "id": "dawn",
+   "kind": "pixabay-image",
+   "query": "dawn sky landscape",
+   "pick": 1634197
+  }
+ ]
+}
