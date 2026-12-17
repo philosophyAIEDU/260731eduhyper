@@ -11,10 +11,13 @@ import { YeonsungAiClass, calculateMetadata as yeonsungMeta, DUR as YEONSUNG_DUR
 import { AiEraAssignmentPractice, calculateMetadata as practiceMeta, DUR as PRACTICE_DUR } from './videos/ai-era-assignment-practice';
 import { calculateMetadata as nb3Meta, DUR as NB3_DUR, Nanobanana3Prof } from './videos/nanobanana3-prof';
 import { calculateMetadata as mdMeta, DUR as MD_DUR, ModuAi } from './videos/modu-ai';
+import { DUR as NOTE_DUR, NoteDemo } from './videos/note-demo';
 
 // One <Composition> per video. New video: copy src/videos/ai-era-assignment, register it here.
 export const RemotionRoot: React.FC = () => (
   <>
+    {/* 노트 테마 견본 (네이비 + 황금) — NOTE-THEME.md */}
+    <Composition id="note-demo" component={NoteDemo} durationInFrames={NOTE_DUR * 30} fps={30} width={1920} height={1080} />
     <Composition
       id="modu-ai"
       component={ModuAi}
