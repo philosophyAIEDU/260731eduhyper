@@ -77,6 +77,7 @@ ffmpeg -i "AI 시대의 과제 영상.mp4" -vn -t 983 -c:a aac -b:a 192k public/
 | --- | --- | --- |
 | `ai-era-assignment` | AI 시대의 과제 (7:15) | 파스텔 시네마틱 |
 | `ai-era-assignment-practice` | AI 시대의 과제 — 직접 해보기 편 (16:23) | **미드나이트 테마** (`theme.css`, `.dark-root` 안에서만) |
+| `note-demo` | 노트 테마 견본 (0:36, 소리 없음) — **다음 영상부터 기본** | **노트 테마** (네이비 + 황금, `kit/note/`, 설명서 `NOTE-THEME.md`) |
 
 `ai-era-assignment-practice` 는 실습 화면이 대부분이라 `shot.tsx` 가 따로 있습니다.
 PPT 에서 뽑은 캡처(`public/ai-era-assignment-practice/shots/`)를 기울어진 모니터에 띄우고,

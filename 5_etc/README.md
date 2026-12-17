@@ -370,6 +370,7 @@ docs/
 scripts/               터미널에서 쓰는 경우용 (데스크탑 앱에서는 불필요)
 videos/                완성한 영상 프로젝트들 (HyperFrames)
 remotion/              같은 영상을 Remotion(React)으로 만드는 키트 — remotion/README.md
+guides/                편집 지침서 — 새 영상은 편집 전에 여기 세팅부터 (guides/README.md)
 upload-videos/         완성 MP4 (Git LFS)
 ../1_작업할 영상/       새 영상 자료를 넣는 곳 (저장소 제외)
 ../2_완성 영상/         완성 MP4 (저장소 제외)
