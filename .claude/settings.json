@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node 5_etc/scripts/guide-check.mjs",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}
