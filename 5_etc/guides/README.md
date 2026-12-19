@@ -20,6 +20,7 @@
 | 폴더 | 형식 · 파트 | 상태 |
 | --- | --- | --- |
 | `_template/` | 새 지침서를 만들 때 복사하는 양식 | — |
+| `book-writing/` | 책 · 집필 (교수님을 위한 AI 책 목차·원고) — 진행 방식 `SYSTEM.md`, 진행판 `PROGRESS.md` | confirmed |
 
 > 지침서를 새로 만들면 이 표에 한 줄 추가한다. 상태는 각 `GUIDE.md` 맨 위 `status:` 가 기준이다
 > (`draft` = 작성 중, `confirmed` = 사용자가 확인함).
